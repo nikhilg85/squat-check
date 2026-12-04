@@ -1,0 +1,25 @@
+:root{--bg:#f3f5f2;--fg:#17201b;--card:#fff;--mut:#5a665f;--ok:#1b7a43;--bad:#b3261e;--na:#8a6100;--ac:#0f5c4a;--ln:#d5dcd7}
+@media(prefers-color-scheme:dark){:root{--bg:#121714;--fg:#e8eee9;--card:#1b231e;--mut:#9aa89f;--ok:#5fd08a;--bad:#ff8a80;--na:#e6b84d;--ac:#6fd3b8;--ln:#2d3932}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 Georgia,"Times New Roman",serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 64px}
+h1{font:700 2.2rem/1.1 "Trebuchet MS",sans-serif;margin:.2em 0}h2{font:600 1.15rem "Trebuchet MS",sans-serif;margin:0 0 .6em}
+.lead{max-width:62ch;color:var(--mut)}.card{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:16px;margin:16px 0}
+input[type=file]{margin-top:8px}progress{width:100%;margin-top:10px}#status{margin-top:8px;font-family:sans-serif}
+.err{color:var(--bad);font-weight:600}.wrap{position:relative;max-height:70vh;margin:auto;width:100%}
+video,canvas{position:absolute;inset:0;width:100%;height:100%}canvas{pointer-events:none}
+.legend{font:.85rem sans-serif;color:var(--mut)}#reps button,#dl{margin:4px 6px 0 0;padding:6px 12px;border:1px solid var(--ac);background:none;color:var(--ac);border-radius:6px;cursor:pointer;font:600 .9rem sans-serif}
+button:focus-visible,input:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.f{border-top:1px solid var(--ln);padding:10px 0;font-family:sans-serif;font-size:.92rem}.f small{color:var(--mut);display:block}
+.b{display:inline-block;padding:1px 8px;border-radius:99px;border:1px solid;font-weight:700;font-size:.8rem;margin-right:6px}
+.meets{color:var(--ok)}.does_not_meet{color:var(--bad)}.cannot_assess{color:var(--na)}
+@media(max-width:600px){h1{font-size:1.7rem}}
+/* responsive layout */
+html{-webkit-text-size-adjust:100%}
+.grid{display:grid;gap:16px;grid-template-columns:1fr}
+.grid>.card{margin:0}
+@media(min-width:900px){main{max-width:1180px}.grid{grid-template-columns:minmax(0,1.5fr) minmax(280px,1fr);align-items:start}#summary{position:sticky;top:16px}}
+#reps button,#dl,input[type=file]{min-height:44px}
+input[type=file]{max-width:100%}
+.f a{color:var(--ac);font-weight:700}
+@media(max-width:600px){.card{padding:12px}main{padding:16px 10px 48px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}

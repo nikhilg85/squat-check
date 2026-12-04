@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Squat Check: side-view squat analysis</title>
+<link rel="stylesheet" href="style.css"></head>
+<body><main>
+<h1>Squat Check</h1>
+<p class="lead">Upload a side-view video of a barbell back squat. You get rep-by-rep feedback judged against the supplied low-bar squat standards. Your video never leaves your device.</p>
+<section class="card" id="req"><h2>Before you upload</h2>
+<ul><li>Formats: MP4, MOV or WebM. Up to 90 seconds and 300 MB. (MOV support depends on your browser.)</li>
+<li>Film from the exact side, camera at hip height, steady, whole body and bar in frame, good light.</li>
+<li>Several reps are fine. Front or rear views are rejected as not assessable.</li></ul>
+<input type="file" id="file" accept="video/mp4,video/quicktime,video/webm,.mp4,.mov,.webm">
+<div id="status" role="status" aria-live="polite"></div>
+<progress id="bar" max="100" value="0" hidden></progress></section>
+<section id="out" hidden>
+<div class="grid"><div class="card"><div class="wrap" id="wrap"><video id="vid" controls playsinline muted></video><canvas id="cv"></canvas></div>
+<p class="legend"><b>●</b> observed landmark &nbsp; <b>◇</b> estimate (patella top, midfoot, bar proxy) &nbsp; <b>○</b> low confidence</p>
+<div id="reps"></div></div>
+<div class="card" id="summary"></div></div>
+<div class="card"><h2>Findings</h2><div id="findings"></div></div>
+<div class="card"><h2>What this video cannot tell us</h2><div id="na"></div></div>
+<div class="card"><h2>Limits</h2><ul><li>The barbell is <b>not detected</b>. The bar path is a proxy taken from the shoulder landmark and is shown as an estimate.</li>
+<li>Tolerances marked "app assumption" are not in the reference document.</li>
+<li>Not a medical or coaching substitute.</li></ul>
+<button id="dl">Download JSON report</button></div></section>
+</main><script type="module" src="app.js"></script></body></html>
